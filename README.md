@@ -1,32 +1,55 @@
-# React + TypeScript + Vite
+# EduSpace – Student Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Project Overview
+EduSpace is a React-based University Student Management Portal designed to help students and university staff manage student information, courses, and registrations through an interactive dashboard.
 
-Currently, two official plugins are available:
+## Features
+- Interactive dashboard with student statistics
+- View and search student records
+- Add and delete students
+- Browse available courses
+- Student registration section
+- Fetch user data from a public API
+- Loading and error handling
+- Responsive user interface
+- Navigation between multiple pages
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
+- React.js
+- JavaScript
+- JSX
+- CSS
+- React Router
+- Context API
+- React Hooks (useState, useEffect)
+- Vite
 
-## React Compiler
+## API Used
+JSONPlaceholder Users API: https://jsonplaceholder.typicode.com/users
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The application fetches user data from this public API and displays it with loading and error states.
 
-## Expanding the Oxlint configuration
+## React Concepts Demonstrated
+- Functional Components
+- Reusable Components and Props
+- Arrow Functions
+- Arrays and Objects
+- Map, Filter and Find
+- Destructuring and Spread Operator
+- State Management
+- Context API
+- React Router
+- Controlled Inputs and Event Handling
+- Conditional Rendering
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+## How to Run Locally
+1. Clone or download this repository.
+2. Run `npm install`.
+3. Run `npm run dev`.
+4. Open the local URL provided by Vite.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+## Live Demo
+[Add deployed Vercel URL here]
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Developer
+Student Project – React-Based Web Application Assignment
